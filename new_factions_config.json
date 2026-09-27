@@ -779,6 +779,11 @@
             "definition": "Whilst within 3\" of Araphant, friendly Spirit models automatically pass Courage Tests when attempting to Charge a model with the Terror special rule.",
             "name": "Binder of Shadows",
             "tag": "Passive"
+          },
+          {
+            "name": "Doorward of Meduseld",
+            "tag": "Passive",
+            "definition": "So long as the Rohan General is alive and on the battlefield, Hama and any Rohan Royal Guard within 6\" of him count as having the Dominant (2) special rule."
           }
         ]
       },
@@ -898,10 +903,6 @@
         "update": {
           "shoot": 4
         }
-      },
-      {
-        "name": "Captain of Dol Amroth",
-        "rename": "Captain of Eriador"
       },
       {
         "name": "Howdah (Great Beast)",
@@ -1084,31 +1085,8 @@
         "rename": "Maridor, Ranger-Marshal of Ithilien"
       },
       {
-        "name": "Anborn, Ranger of Ithilien",
-        "append": {
-          "wargear": [
-            "Esgaroth Bow"
-          ]
-        },
-        "remove": {
-          "wargear": [
-            "Bow"
-          ]
-        },
-        "update": {
-          "attack": 2,
-          "wounds": 2,
-          "points": 60
-        },
-        "rename": "Boran, Marksman of Dale"
-      },
-      {
         "name": "Malbeth the Seer",
         "rename": "Belath, Seer of Arnor"
-      },
-      {
-        "name": "Argadir, Captain of Arnor",
-        "rename": "Angrath, Guardian of Arnor"
       },
       {
         "name": "Angbor the Fearless",
@@ -1119,34 +1097,6 @@
         "append": {
           "specialRules": "Leader (Hobbit Archers)"
         }
-      },
-      {
-        "name": "Frída Tallspear",
-        "update": {
-          "specialRules": [
-            "Readied Stance",
-            "Wall of Blades"
-          ],
-          "points": 70
-        },
-        "append": {
-          "options": [
-            {
-              "name": "Esgaroth Bow",
-              "points": 5
-            },
-            {
-              "name": "Shield",
-              "points": 5
-            }
-          ]
-        },
-        "remove": {
-          "wargear": [
-            "Shield"
-          ]
-        },
-        "rename": "Dafri, Protector of Dale"
       },
       {
         "name": "Bofur the Dwarf, Champion of Erebor",
@@ -1293,22 +1243,6 @@
       {
         "name": "Duinhir, Lord of the Blackroot Vale",
         "rename": "Robin of the Tower Hills"
-      },
-      {
-        "name": "Brorgir the Conjurer",
-        "update": {
-          "wargear": [
-            "Heavy Armour",
-            "Spear"
-          ],
-          "defence": 5
-        },
-        "append": {
-          "specialRules": [
-            "Poisoned Attacks"
-          ]
-        },
-        "rename": "Jafar, Wizard's Apprentice"
       },
       {
         "name": "Arwen Undomiel",
@@ -1491,21 +1425,6 @@
         }
       },
       {
-        "name": "Mahûd Tribesmaster",
-        "append": {
-          "unitType": [
-            "Unique"
-          ],
-          "specialRules": [
-            "Horselord"
-          ]
-        },
-        "rename": "Aladdin, Southern Crusader",
-        "delete": [
-          "unlimited"
-        ]
-      },
-      {
         "name": "King's Champion Group",
         "rename": "Nogrod Battle Brothers",
         "delete": [
@@ -1619,26 +1538,6 @@
           "unlimited"
         ],
         "rename": "Mohan, Swift Fury"
-      },
-      {
-        "name": "Captain of Dale",
-        "update": {
-          "options": [
-            {
-              "name": "Shield",
-              "points": 5
-            },
-            {
-              "name": "Esgaroth Bow",
-              "points": 5
-            }
-          ],
-          "wargear": [
-            "Armour",
-            "Hand weapon"
-          ],
-          "defence": 5
-        }
       },
       {
         "name": "Hero of Gondor (Custom)",
@@ -2446,6 +2345,152 @@
           "courage": 5,
           "intelligence": 6
         }
+      },
+      {
+        "name": "Captain of Dale",
+        "update": {
+          "options": [
+            {
+              "name": "Shield",
+              "points": 5
+            },
+            {
+              "name": "Esgaroth Bow",
+              "points": 5
+            }
+          ],
+          "wargear": [
+            "Armour",
+            "Hand weapon"
+          ],
+          "defence": 5,
+          "specialRules": "Hatred (Drake)"
+        }
+      },
+      {
+        "name": "Anborn, Ranger of Ithilien",
+        "append": {
+          "wargear": [
+            "Esgaroth Bow"
+          ],
+          "specialRules": [
+            "Hatred (Drake)"
+          ]
+        },
+        "remove": {
+          "wargear": [
+            "Bow"
+          ]
+        },
+        "update": {
+          "attack": 2,
+          "wounds": 2,
+          "points": 60
+        },
+        "rename": "Boran, Marksman of Dale"
+      },
+      {
+        "name": "Frída Tallspear",
+        "append": {
+          "options": [
+            {
+              "name": "Esgaroth Bow",
+              "points": 5
+            },
+            {
+              "name": "Shield",
+              "points": 5
+            }
+          ]
+        },
+        "remove": {
+          "wargear": [
+            "Shield"
+          ]
+        },
+        "update": {
+          "specialRules": [
+            "Readied Stance",
+            "Wall of Blades",
+            "Hatred (Drake)"
+          ],
+          "points": 70
+        },
+        "rename": "Dafri, Protector of Dale"
+      },
+      {
+        "name": "Dale Siege Veteran",
+        "update": {
+          "specialRules": "Hatred (Drake)"
+        }
+      },
+      {
+        "name": "Captain of Arnor",
+        "update": {
+          "specialRules": "Ancient Enemies (Angmar)"
+        }
+      },
+      {
+        "name": "Argadir, Captain of Arnor",
+        "rename": "Angrath, Guardian of Arnor",
+        "update": {
+          "specialRules": [
+            {
+              "name": "Ancient Enemies (Angmar)"
+            },
+            {
+              "name": "Master of Battle (5+)",
+              "description": "None"
+            },
+            {
+              "name": "Expert Rider",
+              "description": "None"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Captain of Dol Amroth",
+        "rename": "Captain of Eriador",
+        "update": {
+          "specialRules": "Pride of Eriador"
+        }
+      },
+      {
+        "name": "Brorgir the Conjurer",
+        "append": {
+          "specialRules": [
+            "Poisoned Attacks"
+          ]
+        },
+        "update": {
+          "wargear": [
+            "Heavy Armour",
+            "Spear"
+          ],
+          "defence": 5
+        },
+        "rename": "Zaraphan, Wizard's Apprentice"
+      },
+      {
+        "name": "Mahûd Tribesmaster",
+        "append": {
+          "unitType": [
+            "Unique"
+          ],
+          "wargear": [
+            "Elven hand-and-a-half weapon"
+          ]
+        },
+        "delete": [
+          "unlimited"
+        ],
+        "rename": "Rashadin, Southern Crusader",
+        "remove": {
+          "wargear": [
+            "Hand weapon"
+          ]
+        }
       }
     ],
     "warriors": [
@@ -2608,15 +2653,6 @@
         "rename": "Ranger of Eriador"
       },
       {
-        "name": "Haradrim Warrior",
-        "append": {
-          "options": {
-            "name": "Horse",
-            "points": 5
-          }
-        }
-      },
-      {
         "name": "Grim Hammer Warrior",
         "append": {
           "specialRules": [
@@ -2626,29 +2662,6 @@
         "update": {
           "points": 12,
           "strength": 4
-        }
-      },
-      {
-        "name": "Warrior of Dale",
-        "update": {
-          "options": [
-            {
-              "name": "Banner",
-              "points": 25
-            },
-            {
-              "name": "Shield",
-              "points": 1
-            },
-            {
-              "name": "Spear",
-              "points": 1
-            },
-            {
-              "name": "Esgaroth Bow",
-              "points": 1
-            }
-          ]
         }
       },
       {
@@ -2693,29 +2706,6 @@
             },
             {
               "name": "Spear",
-              "points": 1
-            },
-            {
-              "name": "Bow",
-              "points": 1
-            }
-          ]
-        }
-      },
-      {
-        "name": "Warrior of Eriador",
-        "update": {
-          "options": [
-            {
-              "name": "Banner",
-              "points": 25
-            },
-            {
-              "name": "Shield",
-              "points": 1
-            },
-            {
-              "name": "Pike",
               "points": 1
             },
             {
@@ -3211,55 +3201,6 @@
         "rename": "Vanguard of Rohan"
       },
       {
-        "name": "Knight of Gondor",
-        "update": {
-          "points": 21,
-          "intelligence": 6,
-          "courage": 6,
-          "fight": 5
-        },
-        "remove": {
-          "wargear": [
-            "Horse"
-          ]
-        },
-        "append": {
-          "wargear": [
-            "Armoured horse"
-          ]
-        }
-      },
-      {
-        "name": "Ranger of Arnor",
-        "update": {
-          "options": []
-        }
-      },
-      {
-        "name": "Protector of the White Mountain",
-        "append": {
-          "specialRules": [
-            "Mountain Fighters"
-          ]
-        },
-        "update": {
-          "options": [
-            {
-              "name": "Spear",
-              "points": 1
-            },
-            {
-              "name": "Shield",
-              "points": 1
-            },
-            {
-              "name": "Crossbow",
-              "points": 2
-            }
-          ]
-        }
-      },
-      {
         "name": "Mahûd Raider",
         "append": {
           "specialRules": [
@@ -3491,6 +3432,143 @@
             {
               "name": "War spear",
               "points": 5
+            }
+          ]
+        }
+      },
+      {
+        "name": "Knight of Gondor",
+        "append": {
+          "wargear": [
+            "Armoured horse"
+          ]
+        },
+        "remove": {
+          "wargear": [
+            "Horse"
+          ]
+        },
+        "update": {
+          "points": 21,
+          "intelligence": 6,
+          "courage": 6,
+          "fight": 5,
+          "specialRules": []
+        }
+      },
+      {
+        "name": "Warrior of Dale",
+        "update": {
+          "options": [
+            {
+              "name": "Banner",
+              "points": 25
+            },
+            {
+              "name": "Shield",
+              "points": 1
+            },
+            {
+              "name": "Spear",
+              "points": 1
+            },
+            {
+              "name": "Esgaroth Bow",
+              "points": 1
+            }
+          ],
+          "specialRules": "Hatred (Drake)"
+        }
+      },
+      {
+        "name": "Dale Horseman",
+        "update": {
+          "specialRules": "Hatred (Drake)"
+        }
+      },
+      {
+        "name": "Knight of Arnor",
+        "update": {
+          "specialRules": "Ancient Enemies (Angmar)"
+        }
+      },
+      {
+        "name": "Ranger of Arnor",
+        "update": {
+          "options": [],
+          "specialRules": "Ancient Enemies (Angmar)"
+        }
+      },
+      {
+        "name": "Protector of the White Mountain",
+        "append": {
+          "specialRules": [
+            "Mountain Fighters",
+            "Mountain Dweller"
+          ]
+        },
+        "update": {
+          "options": [
+            {
+              "name": "Spear",
+              "points": 1
+            },
+            {
+              "name": "Shield",
+              "points": 1
+            },
+            {
+              "name": "Crossbow",
+              "points": 2
+            }
+          ]
+        }
+      },
+      {
+        "name": "Warrior of Eriador",
+        "update": {
+          "options": [
+            {
+              "name": "Banner",
+              "points": 25
+            },
+            {
+              "name": "Shield",
+              "points": 1
+            },
+            {
+              "name": "Pike",
+              "points": 1
+            },
+            {
+              "name": "Bow",
+              "points": 1
+            }
+          ],
+          "specialRules": [
+            "Shieldwall"
+          ]
+        }
+      },
+      {
+        "name": "Haradrim Warrior",
+        "update": {
+          "options": [
+            {
+              "name": "Horse",
+              "points": 5
+            },
+            {
+              "name": "War spear",
+              "points": 1
+            },
+            {
+              "name": "Bow",
+              "points": 1
+            },
+            {
+              "name": "Banner",
+              "points": 25
             }
           ]
         }
