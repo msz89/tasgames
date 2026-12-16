@@ -759,7 +759,13 @@ with profile_tab:
     profile_equipment = profile_equipment_rows(source_profile)
     if profile_equipment:
         st.caption("Wargear, options and special rules")
-        st.table(profile_equipment)
+        st.table([
+            {
+                **row,
+                "Points": "" if row["Points"] is None else str(row["Points"]),
+            }
+            for row in profile_equipment
+        ])
 
     for row in edited_rows:
         if row.get("action") == "rename":

@@ -71,11 +71,6 @@
         {
           "name": "Captain of Numenor",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Captain of Minas Tirith",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Hero of Gondor (Custom)"
         }
       ],
       "warriors": [
@@ -100,11 +95,6 @@
         {
           "name": "Captain of Rohan",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Captain of Rohan",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Hero of Rohan (Custom)"
         },
         {
           "name": "Olwyn, Shieldmaiden of Rohan",
@@ -133,11 +123,6 @@
         {
           "name": "Captain of Dale",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Captain of Dale",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Hero of Dale (Custom)"
         },
         {
           "name": "Anborn, Ranger of Ithilien",
@@ -179,11 +164,6 @@
           "heroicTier": "Hero of Fortitude"
         },
         {
-          "name": "Captain of Arnor",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Hero of Arnor (Custom)"
-        },
-        {
           "name": "Malbeth the Seer",
           "heroicTier": "Hero of Fortitude"
         },
@@ -220,11 +200,6 @@
         {
           "name": "Haradrim Chieftain",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Haradrim Chieftain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Hero of Harad (Custom)"
         },
         {
           "name": "Brorgir the Conjurer",
@@ -271,11 +246,6 @@
           "heroicTier": "Hero of Fortitude"
         },
         {
-          "name": "Captain of Minas Tirith",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Hero of Eriador (Custom)"
-        },
-        {
           "name": "Angbor the Fearless",
           "heroicTier": "Hero of Fortitude"
         },
@@ -316,11 +286,6 @@
           "heroicTier": "Hero of Fortitude"
         },
         {
-          "name": "Rivendell Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Champion of Lindon (Custom)"
-        },
-        {
           "name": "Erestor",
           "heroicTier": "Hero of Fortitude"
         },
@@ -347,11 +312,6 @@
         {
           "name": "Erebor Dwarf Captain",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Erebor Dwarf Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Champion of Erebor (Custom)"
         },
         {
           "name": "Gloin the Dwarf, Champion of Erebor",
@@ -385,11 +345,6 @@
         {
           "name": "Iron Hills Captain",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Iron Hills Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Champion of the Iron Hills (Custom)"
         },
         {
           "name": "Gimli, Son of Gloin",
@@ -428,11 +383,6 @@
           "heroicTier": "Hero of Fortitude"
         },
         {
-          "name": "Mirkwood Ranger Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Champion of Mirkwood (Custom)"
-        },
-        {
           "name": "Tauriel, Ranger of Mirkwood",
           "heroicTier": "Hero of Fortitude"
         },
@@ -459,11 +409,6 @@
         {
           "name": "Galadhrim Captain",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Galadhrim Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Champion of Lorien (Custom)"
         },
         {
           "name": "Lothlorien Captain",
@@ -494,11 +439,6 @@
         {
           "name": "Dwarf Captain",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Dwarf Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Champion of Nogrod (Custom)"
         },
         {
           "name": "King's Champion Group",
@@ -535,11 +475,6 @@
         {
           "name": "Morannon Orc Captain",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Mordor Orc Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Villain of Mordor (Custom)"
         },
         {
           "name": "Goroth, Captain of the Morannon",
@@ -579,11 +514,6 @@
           "heroicTier": "Hero of Fortitude"
         },
         {
-          "name": "Moria Goblin Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Villain of Moria (Custom)"
-        },
-        {
           "name": "Grinnah",
           "heroicTier": "Hero of Fortitude"
         },
@@ -613,11 +543,6 @@
           "heroicTier": "Hero of Fortitude"
         },
         {
-          "name": "Uruk-Hai Scout Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Villain of Isengard (Custom)"
-        },
-        {
           "name": "Yazneg, Hunter Orc Captain",
           "heroicTier": "Hero of Fortitude"
         },
@@ -645,11 +570,6 @@
         {
           "name": "Easterling Captain",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Easterling Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Villain of Rhun (Custom)"
         },
         {
           "name": "The Shadow of Rhudaur",
@@ -682,11 +602,6 @@
           "heroicTier": "Hero of Fortitude"
         },
         {
-          "name": "Angmar Orc Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Villain of Angmar (Custom)"
-        },
-        {
           "name": "Castellan of Dol Guldur",
           "heroicTier": "Hero of Fortitude"
         },
@@ -714,11 +629,6 @@
         {
           "name": "Corsair Captain",
           "heroicTier": "Hero of Fortitude"
-        },
-        {
-          "name": "Corsair Captain",
-          "heroicTier": "Hero of Fortitude",
-          "duplicateAs": "Villain of Umbar (Custom)"
         },
         {
           "name": "The Mouth of Sauron",
@@ -1025,23 +935,6 @@
         }
       },
       {
-        "name": "Narzug, Hunter Orc Captain",
-        "rename": "Karl, Crowseye",
-        "append": {
-          "wargear": [
-            "Bow"
-          ]
-        },
-        "remove": {
-          "wargear": [
-            "Orc Bow"
-          ],
-          "specialRules": [
-            "Poisoned Attacks (Orc Bow)"
-          ]
-        }
-      },
-      {
         "name": "The Shadow of Rhudaur",
         "append": {
           "specialRules": [
@@ -1065,32 +958,8 @@
         "rename": "Southern Crusader"
       },
       {
-        "name": "Halbarad",
-        "append": {
-          "wargear": [
-            "Longbow"
-          ],
-          "specialRules": [
-            "Well-aimed Shot"
-          ]
-        },
-        "remove": {
-          "wargear": [
-            "Bow"
-          ]
-        },
-        "update": {
-          "points": 75
-        },
-        "rename": "Maridor, Ranger-Marshal of Ithilien"
-      },
-      {
         "name": "Malbeth the Seer",
         "rename": "Belath, Seer of Arnor"
-      },
-      {
-        "name": "Angbor the Fearless",
-        "rename": "William Wallace, The Braveheart"
       },
       {
         "name": "Dunedain",
@@ -1241,10 +1110,6 @@
         }
       },
       {
-        "name": "Duinhir, Lord of the Blackroot Vale",
-        "rename": "Robin of the Tower Hills"
-      },
-      {
         "name": "Arwen Undomiel",
         "update": {
           "options": [
@@ -1307,25 +1172,6 @@
           "points": 70
         },
         "rename": "Fundin, Iron Will"
-      },
-      {
-        "name": "Gloin the Dwarf, Champion of Erebor",
-        "append": {
-          "specialRules": [
-            "Sworn Protector (Erebor)"
-          ]
-        },
-        "remove": {
-          "specialRules": [
-            "Sworn Protector (Thorin)"
-          ]
-        },
-        "update": {
-          "fight": 5,
-          "might": 2,
-          "points": 90
-        },
-        "rename": "Hadahod, Mountain Rage"
       },
       {
         "name": "Nori the Dwarf, Champion of Erebor",
@@ -1421,18 +1267,6 @@
               "name": "Shield",
               "points": 5
             }
-          ]
-        }
-      },
-      {
-        "name": "King's Champion Group",
-        "rename": "Nogrod Battle Brothers",
-        "delete": [
-          "unlimited"
-        ],
-        "append": {
-          "unitType": [
-            "Unique"
           ]
         }
       },
@@ -1538,813 +1372,6 @@
           "unlimited"
         ],
         "rename": "Mohan, Swift Fury"
-      },
-      {
-        "name": "Hero of Gondor (Custom)",
-        "update": {
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "wargear": [],
-          "specialRules": [],
-          "faction": "Gondor",
-          "points": 35,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "fight": 5,
-          "courage": 6,
-          "intelligence": 6
-        }
-      },
-      {
-        "name": "Hero of Arnor (Custom)",
-        "update": {
-          "points": 30,
-          "fight": 4,
-          "strength": 3,
-          "defence": 5,
-          "attack": 1,
-          "courage": 6,
-          "intelligence": 6,
-          "might": 1,
-          "specialRules": [
-            "Ancient Enemy (Angmar)"
-          ],
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ]
-        }
-      },
-      {
-        "name": "Hero of Rohan (Custom)",
-        "update": {
-          "fight": 3,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Expert Rider",
-            "Horse Lord"
-          ],
-          "points": 25,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ]
-        }
-      },
-      {
-        "name": "Hero of Dale (Custom)",
-        "update": {
-          "fight": 4,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Sharpshooter",
-            "Hatred (Drake)"
-          ],
-          "points": 30,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ],
-          "courage": 6,
-          "intelligence": 6
-        }
-      },
-      {
-        "name": "Hero of Harad (Custom)",
-        "update": {
-          "fight": 3,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Poisoned Attacks (Bow)"
-          ],
-          "points": 25,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ],
-          "courage": 5,
-          "intelligence": 5
-        }
-      },
-      {
-        "name": "Hero of Eriador (Custom)",
-        "update": {
-          "fight": 4,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [],
-          "points": 25,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ],
-          "courage": 5,
-          "intelligence": 6
-        }
-      },
-      {
-        "name": "Champion of Lindon (Custom)",
-        "update": {
-          "fight": 5,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Expert Rider",
-            "Woodland Creature"
-          ],
-          "points": 35,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Elven Hand-and-a-half weapon"
-          ],
-          "courage": 4,
-          "intelligence": 4
-        }
-      },
-      {
-        "name": "Champion of Erebor (Custom)",
-        "update": {
-          "fight": 4,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Mountain Dweller"
-          ],
-          "points": 30,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Dual Hand weapons"
-          ],
-          "courage": 5,
-          "intelligence": 6
-        }
-      },
-      {
-        "name": "Champion of the Iron Hills (Custom)",
-        "update": {
-          "fight": 4,
-          "strength": 4,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Mountain Dweller"
-          ],
-          "points": 30,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ],
-          "courage": 5,
-          "intelligence": 5
-        }
-      },
-      {
-        "name": "Champion of Mirkwood (Custom)",
-        "update": {
-          "fight": 5,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Woodland Creature"
-          ],
-          "points": 35,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Elven Hand-and-a-half weapon"
-          ],
-          "shoot": 3,
-          "courage": 4,
-          "intelligence": 5
-        }
-      },
-      {
-        "name": "Champion of Lorien (Custom)",
-        "update": {
-          "fight": 5,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Woodland Creature",
-            "Sharpshooter"
-          ],
-          "points": 35,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ],
-          "shoot": 3,
-          "courage": 4,
-          "intelligence": 4
-        }
-      },
-      {
-        "name": "Champion of Nogrod (Custom)",
-        "update": {
-          "fight": 4,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Mountain Dweller",
-            "Ancient Enemies (Goblin)"
-          ],
-          "points": 30,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon",
-            "Throwing Weapons"
-          ],
-          "courage": 5,
-          "intelligence": 5
-        }
-      },
-      {
-        "name": "Villain of Mordor (Custom)",
-        "update": {
-          "fight": 3,
-          "strength": 4,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "End the Race of Men"
-          ],
-          "points": 25,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ],
-          "courage": 7,
-          "intelligence": 7
-        }
-      },
-      {
-        "name": "Villain of Moria (Custom)",
-        "update": {
-          "fight": 2,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Cave Dweller"
-          ],
-          "points": 20,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ],
-          "courage": 7,
-          "intelligence": 7
-        }
-      },
-      {
-        "name": "Villain of Isengard (Custom)",
-        "update": {
-          "fight": 4,
-          "strength": 4,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Hatred Rohan"
-          ],
-          "points": 30,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ],
-          "courage": 5,
-          "intelligence": 5
-        }
-      },
-      {
-        "name": "Villain of Rhun (Custom)",
-        "update": {
-          "fight": 4,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Phalanx"
-          ],
-          "points": 30,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ]
-        }
-      },
-      {
-        "name": "Villain of Angmar (Custom)",
-        "update": {
-          "fight": 3,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Terror"
-          ],
-          "points": 25,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ],
-          "courage": 7,
-          "intelligence": 7
-        }
-      },
-      {
-        "name": "Villain of Umbar (Custom)",
-        "update": {
-          "fight": 4,
-          "strength": 3,
-          "defence": 4,
-          "attack": 1,
-          "might": 1,
-          "specialRules": [
-            "Terror",
-            "Visage of Terror"
-          ],
-          "points": 30,
-          "options": [
-            {
-              "name": "Increase cost by 5",
-              "points": 5
-            },
-            {
-              "name": "Increase cost by 10",
-              "points": 10
-            },
-            {
-              "name": "Increase cost by 20",
-              "points": 20
-            },
-            {
-              "name": "Increase cost by 30",
-              "points": 30
-            },
-            {
-              "name": "Increase cost by 40",
-              "points": 40
-            },
-            {
-              "name": "Increase cost by 50",
-              "points": 50
-            }
-          ],
-          "wargear": [
-            "Hand weapon"
-          ],
-          "courage": 5,
-          "intelligence": 6
-        }
       },
       {
         "name": "Captain of Dale",
@@ -2491,6 +1518,82 @@
             "Hand weapon"
           ]
         }
+      },
+      {
+        "name": "Halbarad",
+        "append": {
+          "wargear": [
+            "Longbow"
+          ],
+          "specialRules": [
+            "Well-aimed Shot"
+          ]
+        },
+        "remove": {
+          "wargear": [
+            "Bow"
+          ]
+        },
+        "update": {
+          "points": 75
+        },
+        "rename": "Mordan, Ranger of Ithilien"
+      },
+      {
+        "name": "Angbor the Fearless",
+        "rename": "Haldric Stoneheart"
+      },
+      {
+        "name": "Duinhir, Lord of the Blackroot Vale",
+        "rename": "Radanir of the Tower Hills"
+      },
+      {
+        "name": "Gloin the Dwarf, Champion of Erebor",
+        "append": {
+          "specialRules": [
+            "Sworn Protector (Erebor)"
+          ]
+        },
+        "remove": {
+          "specialRules": [
+            "Sworn Protector (Thorin)"
+          ]
+        },
+        "update": {
+          "fight": 5,
+          "might": 2,
+          "points": 90
+        },
+        "rename": "Hadhod, Mountain Rage"
+      },
+      {
+        "name": "King's Champion Group",
+        "append": {
+          "unitType": [
+            "Unique"
+          ]
+        },
+        "delete": [
+          "unlimited"
+        ],
+        "rename": "Nogrod Champion Group"
+      },
+      {
+        "name": "Narzug, Hunter Orc Captain",
+        "append": {
+          "wargear": [
+            "Bow"
+          ]
+        },
+        "remove": {
+          "wargear": [
+            "Orc Bow"
+          ],
+          "specialRules": [
+            "Poisoned Attacks (Orc Bow)"
+          ]
+        },
+        "rename": "Carl, Crowseye"
       }
     ],
     "warriors": [
@@ -2608,14 +1711,6 @@
         "name": "Warg Marauder",
         "update": {
           "points": 30
-        }
-      },
-      {
-        "name": "Moria Goblin Prowler",
-        "append": {
-          "wargear": [
-            "Anduril, Flame of the West"
-          ]
         }
       },
       {
@@ -2878,17 +1973,6 @@
         "rename": "Nogrod Dwarf Ranger"
       },
       {
-        "name": "Mordor Troll",
-        "append": {
-          "options": [
-            {
-              "name": "Warhorn",
-              "points": 25
-            }
-          ]
-        }
-      },
-      {
         "name": "Morannon Orc Warrior",
         "update": {
           "options": [
@@ -3132,7 +2216,7 @@
             },
             {
               "name": "Spear",
-              "points": 25
+              "points": 1
             }
           ]
         }
@@ -3426,17 +2510,6 @@
         }
       },
       {
-        "name": "Khandish Charioteer",
-        "append": {
-          "options": [
-            {
-              "name": "War spear",
-              "points": 5
-            }
-          ]
-        }
-      },
-      {
         "name": "Knight of Gondor",
         "append": {
           "wargear": [
@@ -3569,6 +2642,17 @@
             {
               "name": "Banner",
               "points": 25
+            }
+          ]
+        }
+      },
+      {
+        "name": "Khandish Charioteer",
+        "append": {
+          "options": [
+            {
+              "name": "Exchange hand-and-a-half weapon for war spear",
+              "points": 5
             }
           ]
         }
