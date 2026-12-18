@@ -1645,7 +1645,7 @@
           "type"
         ]
       },
-            {
+      {
         "name": "War goat",
         "update": {
           "points": 8,
@@ -1657,8 +1657,12 @@
           ],
           "unitType": [
             "Warrior",
+            "Infantry",
             "Beast"
-          ]
+          ],
+        "wargear":[
+          "Horns (hand weapon)"
+        ]
         },
         "remove": {
           "unitType": [
