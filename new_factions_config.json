@@ -654,6 +654,11 @@
         "toSection": "warriors"
       },
       {
+        "name": "War goat",
+        "fromSection": "gear",
+        "toSection": "warriors"
+      },
+      {
         "name": "Mirkwood Hunting Spider",
         "fromSection": "warriors",
         "toSection": "gear",
@@ -719,7 +724,6 @@
           },
           {
             "name": "Sling",
-            "type": "Bow",
             "definition": "12\" Range, 1 Strength"
           }
         ]
@@ -1500,26 +1504,6 @@
         "rename": "Zaraphan, Wizard's Apprentice"
       },
       {
-        "name": "Mahûd Tribesmaster",
-        "append": {
-          "unitType": [
-            "Unique"
-          ],
-          "wargear": [
-            "Elven hand-and-a-half weapon"
-          ]
-        },
-        "delete": [
-          "unlimited"
-        ],
-        "rename": "Rashadin, Southern Crusader",
-        "remove": {
-          "wargear": [
-            "Hand weapon"
-          ]
-        }
-      },
-      {
         "name": "Halbarad",
         "append": {
           "wargear": [
@@ -1594,6 +1578,26 @@
           ]
         },
         "rename": "Carl, Crowseye"
+      },
+      {
+        "name": "Mahûd Tribesmaster",
+        "append": {
+          "unitType": [
+            "Unique"
+          ],
+          "specialRules": [
+            "The Warrior Bride"
+          ]
+        },
+        "remove": {
+          "wargear": [
+            "Hand weapon"
+          ]
+        },
+        "delete": [
+          "unlimited"
+        ],
+        "rename": "Rashadin, Southern Crusader"
       }
     ],
     "warriors": [
@@ -1633,6 +1637,30 @@
           "specialRules": [
             "Feral"
           ],
+          "unitType": [
+            "Mount"
+          ]
+        },
+        "delete": [
+          "type"
+        ]
+      },
+            {
+        "name": "War goat",
+        "update": {
+          "points": 8,
+          "attack":1
+        },
+        "append": {
+          "factions": [
+            "Iron HIlls"
+          ],
+          "unitType": [
+            "Warrior",
+            "Beast"
+          ]
+        },
+        "remove": {
           "unitType": [
             "Mount"
           ]
@@ -2399,10 +2427,6 @@
         }
       },
       {
-        "name": "Iron Hills Chariot",
-        "rename": "Iron Chariot"
-      },
-      {
         "name": "Corsair Crossbowman"
       },
       {
@@ -2656,6 +2680,9 @@
             }
           ]
         }
+      },
+      {
+        "name": "Iron Hills Chariot"
       }
     ]
   }
