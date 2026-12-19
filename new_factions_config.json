@@ -1649,11 +1649,14 @@
         "name": "War goat",
         "update": {
           "points": 8,
-          "attack":1
+          "attack":1,
+          "faction":[
+            "Iron Hills"
+          ]
         },
         "append": {
           "factions": [
-            "Iron Hills"
+            "The Iron Hills"
           ],
           "unitType": [
             "Warrior",
